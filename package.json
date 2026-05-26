@@ -1,0 +1,30 @@
+{
+  "name": "astro-image-optimize",
+  "version": "0.1.0",
+  "description": "Claude Code skill for optimizing all images in an Astro static site. Generates AVIF + WebP + JPEG at multiple widths, backs up originals, and prints <picture> snippets ready to paste.",
+  "type": "module",
+  "main": "lib/optimize.js",
+  "exports": {
+    ".": "./lib/optimize.js",
+    "./scan": "./lib/scan-img-tags.js"
+  },
+  "scripts": {
+    "optimize": "node scripts/optimize-images.js",
+    "optimize:force": "node scripts/optimize-images.js --force",
+    "find-img-tags": "node scripts/find-img-tags.js",
+    "example:single": "node examples/single-image.js"
+  },
+  "keywords": ["claude", "claude-code", "skill", "astro", "image-optimization", "sharp", "avif", "webp", "cloudflare-pages"],
+  "license": "MIT",
+  "author": "Robiu Eruda",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ErudaRobiu/astro-image-optimize.git"
+  },
+  "dependencies": {
+    "sharp": "^0.33.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
